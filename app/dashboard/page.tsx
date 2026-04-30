@@ -16,7 +16,7 @@ export default function DashboardPage() {
 
         <main className="dashboard-main">
           <div className="dashboard-container">
-            <div className="welcome-section">
+            <div className="welcome-head">
               <h1>Добро пожаловать, {user?.login}!</h1>
               <p>Рады видеть вас в личном кабинете</p>
             </div>

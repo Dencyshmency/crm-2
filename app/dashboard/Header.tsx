@@ -1,10 +1,15 @@
-// components/Header.tsx
 "use client";
 
 import { useAuth } from "@/components/contexts/AuthContext";
-import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
+import { HiUserGroup } from "react-icons/hi";
+import { IoIosStar } from "react-icons/io";
+import { FaMoneyCheck } from "react-icons/fa6";
+import { SiGooglemarketingplatform } from "react-icons/si";
+import { GiBugleCall } from "react-icons/gi";
+import { RiLogoutBoxLine } from "react-icons/ri";
+import { IoMdSettings } from "react-icons/io";
 
 import logo from "@/public/logo.svg";
 
@@ -14,21 +19,42 @@ export default function Header() {
 
   return (
     <header className="dashboard-header">
-      <div className="header-container">
-        <div className="logo">
-          <Image src={logo} alt="Описание изображения" width={120} priority />
-        </div>
-        <div className="user-info-header">
-          <div className="user-avatar">
-            {user?.login?.charAt(0).toUpperCase()}
-          </div>
-          <div className="user-details">
-            <span className="user-name">{user?.login}</span>
-            <button onClick={logout} className="logout-btn">
-              Выйти
-            </button>
-          </div>
-        </div>
+      <div className="logo">
+        <Image src={logo} alt="Описание изображения" width={120} priority />
+      </div>
+      <div className="dashboard-nav-wrapper">
+        <ul className="dashboard-nav-items">
+          <li>
+            <IoIosStar />
+            <p>Менеджеры</p>
+          </li>
+          <li>
+            <HiUserGroup />
+            <p>Сотрудники</p>
+          </li>
+          <li>
+            <FaMoneyCheck />
+            <p>Финансы</p>
+          </li>
+          <li>
+            <SiGooglemarketingplatform />
+            <p>Маркетинг</p>
+          </li>
+          <li>
+            <GiBugleCall />
+            <p>Call-центер</p>
+          </li>
+        </ul>
+      </div>
+      <div className="user-info-header">
+        <button>
+          <p>Настройки</p>
+          <IoMdSettings />
+        </button>
+        <button onClick={logout} className="logout-btn">
+          <p>Выйти</p>
+          <RiLogoutBoxLine />
+        </button>
       </div>
     </header>
   );

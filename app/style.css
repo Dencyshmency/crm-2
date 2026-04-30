@@ -111,14 +111,116 @@ footer {
   font-size: 13px;
 }
 
-/* dddddddddd */
-
-/* app/globals.css - добавьте эти стили */
-
-/* Dashboard Layout */
 .dashboard-page {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  /* background: linear-gradient(135deg, #000000 0%, #a24b4b 100%); */
+  background: #ececec;
+}
+
+.dashboard-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 300px;
+  height: 100%;
+  background: #fff;
+  border-right: 1px solid #00000057;
+  flex-shrink: 0;
+}
+
+.dashboard-nav-wrapper {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(0deg, #000000 0%, #a24b4b 100%);
+}
+
+.logo {
+  padding: 15px 30px;
+}
+
+.logo img {
+  width: 100%;
+}
+
+.dashboard-nav-items {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.dashboard-nav-items li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 30px;
+  width: 100%;
+  border-bottom: 1px solid #ffffff1f;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dashboard-nav-items li:hover {
+  transition: 0.3s ease;
+  background: #ffffff0c;
+}
+
+.dashboard-nav-items li p {
+  font-size: 20px;
+  color: #fff;
+}
+
+.dashboard-nav-items li svg {
+  width: 24px;
+  height: 24px;
+  fill: #fff;
+}
+
+.dashboard-main {
+  width: calc(100% - 300px);
+  margin-left: auto;
+}
+
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+.welcome-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.welcome-head h1 {
+  font-size: 32px;
+}
+
+.welcome-head p {
+  font-size: 18px;
+}
+
+.user-info-header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.user-info-header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 0;
+  cursor: pointer;
+  width: 50%;
+}
+
+.user-info-header button:first-child {
+  border-right: 1px solid #00000057;
 }
